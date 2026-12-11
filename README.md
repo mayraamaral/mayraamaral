@@ -34,15 +34,15 @@ Software Engineer at [Translational Analytics & Statistics](https://www.trans-st
   <br />
   
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C567%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C568%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-320%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-321%20hrs%206%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 438.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,186 Contributions in the Year 2026
+> 🏆 1,191 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -53,21 +53,21 @@ Software Engineer at [Translational Analytics & Statistics](https://www.trans-st
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                8352 commits        ██████░░░░░░░░░░░░░░░░░░░   22.52 % 
-🌆 Daytime                21084 commits       ██████████████░░░░░░░░░░░   56.84 % 
-🌃 Evening                5694 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
-🌙 Night                  1962 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+🌞 Morning                8444 commits        ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
+🌆 Daytime                21301 commits       ██████████████░░░░░░░░░░░   56.87 % 
+🌃 Evening                5738 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+🌙 Night                  1974 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   6786 commits        █████░░░░░░░░░░░░░░░░░░░░   18.30 % 
-Tuesday                  7533 commits        █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
-Wednesday                8409 commits        ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-Thursday                 6794 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
-Friday                   5469 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Saturday                 1222 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
-Sunday                   879 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+Monday                   6848 commits        █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
+Tuesday                  7607 commits        █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+Wednesday                8493 commits        ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+Thursday                 6877 commits        █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+Friday                   5525 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Saturday                 1226 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+Sunday                   881 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
 ```
 
 
@@ -77,41 +77,41 @@ Sunday                   879 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               3 hrs 17 mins       ████████████████████░░░░░   78.56 % 
-Other                    40 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.16 % 
-SQL                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+TypeScript               2 hrs 51 mins       ████████████████████░░░░░   81.90 % 
+Other                    27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+JSON                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
+SQL                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 8 mins        █████████████████████████   99.07 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+Claude Code              3 hrs 26 mins       █████████████████████████   98.48 % 
+VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 
 💻 Operating System: 
-Linux                    4 hrs 10 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 9 mins (99.59%)
+⏱ AI Coding Time: 3 hrs 27 mins (99.1%)
 
-✍️ 1,595 lines written by AI, 1 lines written by hand (99.94% AI-written)
+✍️ 1,423 lines written by AI, 1 lines written by hand (99.93% AI-written)
 
-🔤 3,588,117 Input Tokens, 305,921 Output Tokens
+🔤 3,057,641 Input Tokens, 266,175 Output Tokens
 
-💵 $36.49 Estimated AI Cost This Week
+💵 $28.05 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 71 AI Prompts
+🧠 15 AI Sessions, 74 AI Prompts
 
-Opus                     1,745 lines         █████████████████████████   100.00 % 
+Opus                     1,555 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.94% of written lines came from AI
-📚 Verbose Prompter — average 3,981 characters per prompt
+🤖 AI-Driven — 99.93% of written lines came from AI
+📚 Verbose Prompter — average 4,814 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 2.02% of changed lines were hand-edited
+🚀 High AI Trust — 2.26% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -127,7 +127,7 @@ Shell                    3 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 08:27:30 UTC
+ Last Updated on 11/12/2026 09:58:41 UTC
 <!--END_SECTION:waka-->
 
 </details>
