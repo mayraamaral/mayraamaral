@@ -42,7 +42,7 @@ Software Engineer at [Translational Analytics & Statistics](https://www.trans-st
 
 > 📦 438.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,197 Contributions in the Year 2026
+> 🏆 1,207 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -53,21 +53,21 @@ Software Engineer at [Translational Analytics & Statistics](https://www.trans-st
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                8444 commits        ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-🌆 Daytime                21309 commits       ██████████████░░░░░░░░░░░   56.88 % 
-🌃 Evening                5741 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-🌙 Night                  1972 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+🌞 Morning                8930 commits        ██████░░░░░░░░░░░░░░░░░░░   22.76 % 
+🌆 Daytime                22291 commits       ██████████████░░░░░░░░░░░   56.82 % 
+🌃 Evening                5976 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
+🌙 Night                  2032 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   6848 commits        █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-Tuesday                  7607 commits        █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
-Wednesday                8493 commits        ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-Thursday                 6877 commits        █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
-Friday                   5534 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
-Saturday                 1226 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-Sunday                   881 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+Monday                   7175 commits        █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
+Tuesday                  8018 commits        █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+Wednesday                8853 commits        ██████░░░░░░░░░░░░░░░░░░░   22.57 % 
+Thursday                 7227 commits        █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
+Friday                   5819 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
+Saturday                 1246 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
+Sunday                   891 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 ```
 
 
@@ -77,40 +77,41 @@ Sunday                   881 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               4 hrs 24 mins       ██████████████████████░░░   89.21 % 
-Other                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Text                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
-SQL                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+TypeScript               5 hrs 38 mins       ████████████████████░░░░░   79.30 % 
+Markdown                 45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
+Other                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
+Text                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+SQL                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 48 mins       ████████████████████████░   97.11 % 
-VS Code                  8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+Claude Code              6 hrs 57 mins       ████████████████████████░   97.99 % 
+VS Code                  8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 
 💻 Operating System: 
-Linux                    4 hrs 57 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 49 mins (97.63%)
+⏱ AI Coding Time: 6 hrs 59 mins (98.35%)
 
-✍️ 2,280 lines written by AI, 6 lines written by hand (99.74% AI-written)
+✍️ 4,222 lines written by AI, 6 lines written by hand (99.86% AI-written)
 
-🔤 4,469,008 Input Tokens, 386,233 Output Tokens
+🔤 6,445,235 Input Tokens, 542,292 Output Tokens
 
-💵 $41.82 Estimated AI Cost This Week
+💵 $63.61 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 109 AI Prompts
+🧠 19 AI Sessions, 149 AI Prompts
 
-Opus                     2,453 lines         █████████████████████████   100.00 % 
+Opus                     6,666 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📚 Verbose Prompter — average 5,119 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 5.44% of changed lines were hand-edited
+🤖 AI-Driven — 99.86% of written lines came from AI
+📚 Verbose Prompter — average 4,916 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 2.07% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -126,7 +127,7 @@ Shell                    3 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:45:53 UTC
+ Last Updated on 15/12/2026 14:57:55 UTC
 <!--END_SECTION:waka-->
 
 </details>
