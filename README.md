@@ -34,9 +34,9 @@ Software Engineer at [Translational Analytics & Statistics](https://www.trans-st
   <br />
   
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C582%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C582%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-334%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-336%20hrs%209%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -77,41 +77,40 @@ Sunday                   887 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               4 hrs 28 mins       █████████████████░░░░░░░░   68.74 % 
-Other                    1 hr 13 mins        █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
-Text                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
-Markdown                 22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
-SQL                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+TypeScript               2 hrs 54 mins       ███████████████░░░░░░░░░░   60.55 % 
+Other                    1 hr 12 mins        ██████░░░░░░░░░░░░░░░░░░░   25.21 % 
+Text                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
+Markdown                 17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+SQL                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 
 🔥 Editors: 
-Claude Code              6 hrs 29 mins       █████████████████████████   99.57 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
+Claude Code              4 hrs 47 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 30 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 29 mins (99.7%)
+⏱ AI Coding Time: 4 hrs 47 mins (100.0%)
 
-✍️ 5,904 lines written by AI, 3 lines written by hand (99.95% AI-written)
+✍️ 2,882 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,276,531 Input Tokens, 731,057 Output Tokens
+🔤 4,846,567 Input Tokens, 457,948 Output Tokens
 
-💵 $85.46 Estimated AI Cost This Week
+💵 $53.21 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 144 AI Prompts
+🧠 9 AI Sessions, 107 AI Prompts
 
-Opus                     6,576 lines         ████████████████████████░   97.42 % 
-Sonnet                   174 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
+Opus                     2,907 lines         ████████████████████████░   96.93 % 
+Sonnet                   92 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📚 Verbose Prompter — average 3,176 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 0.18% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 3,467 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -127,7 +126,7 @@ Shell                    3 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:37:39 UTC
+ Last Updated on 25/12/2026 23:35:02 UTC
 <!--END_SECTION:waka-->
 
 </details>
